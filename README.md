@@ -60,7 +60,7 @@ The analysis follows a **classification modeling approach** to predict whether a
 
 The Decision Tree model was optimized using GridSearchCV with five-fold cross-validation on the training data, evaluating 72 hyperparameter combinations (360 cross-validation fits). The best combination used Gini impurity, a maximum depth of 5, a minimum split size of 1% of training samples. Test accuracy improved from 83.95% to 89.78%, while training accuracy decreased from 99.56% to 90.25%, indicating substantially reduced overfitting. Precision for successful conversions improved from 30.96% to 63.41%, while recall decreased from 32.12% to 26.51%.
 
-Logistic Regression model enhancements included feature scaling, removal of redundant/correlated variables, polynomial features and interactions, L1 regularization for feature selection, and statistical significance testing. The selected model with manual feature engineering (Log Reg 3) achieved approximately 89.7% test accuracy, 66.7% positive-class precision, and 21.5% positive-class recall at the classification threshold of 0.5; by comparison, KNN achieved 26.2% positive-class recall.
+Logistic Regression model enhancements included feature scaling, removal of redundant/correlated variables, polynomial features and interactions, L1 regularization for feature selection, and statistical significance testing. The selected model with manual feature engineering (Log Reg 3) achieved approximately 89.7% test accuracy, 66.7% positive-class precision, and 21.5% positive-class recall at the classification threshold of 0.5; by comparison.
 
 \
 **Classification Models Comparison**
